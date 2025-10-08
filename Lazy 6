@@ -1,0 +1,12 @@
+-- plugins.lua (Inside lazyvim/lua/lazyvim/plugins/)
+
+return {
+    -- Example plugin: nvim-treesitter
+    { 'nvim-treesitter/nvim-treesitter', run = ':TSUpdate' },
+
+    -- Example plugin: nvim-lspconfig
+    { 'neovim/nvim-lspconfig' },
+
+    -- Example plugin: nvim-cmp (auto-completion)
+    { 'hrsh7th/nvim-cmp' },
+}
